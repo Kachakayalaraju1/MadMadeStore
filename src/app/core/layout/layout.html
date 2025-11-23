@@ -1,0 +1,22 @@
+<header class="mm-header">
+  <div class="mm-logo">MadMade<span>•</span></div>
+ <nav class="mm-nav">
+  <a routerLink="/" routerLinkActive="mm-nav__link--active" class="mm-nav__link">Home</a>
+  <a routerLink="/collections" routerLinkActive="mm-nav__link--active" class="mm-nav__link">Collections</a>
+  <a routerLink="/story" routerLinkActive="mm-nav__link--active" class="mm-nav__link">Story</a>
+  <a routerLink="/support" routerLinkActive="mm-nav__link--active" class="mm-nav__link">Support</a>
+</nav>
+
+  <div class="mm-header__right">
+    <button class="mm-btn mm-btn--ghost">Sign In</button>
+    <button class="mm-btn mm-btn--primary">Start Building</button>
+  </div>
+</header>
+
+<main class="mm-content">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="mm-footer">
+  <p>&copy; {{ currentYear }} MadMade. All rights reserved.</p>
+</footer>
